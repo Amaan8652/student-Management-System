@@ -1,0 +1,28 @@
+﻿
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+ <h1>Upload the file</h1> 
+
+
+
+<form asp-action="UploadFile" asp-controller="Home" method="post" enctype="multipart/form-data">
+    <input type="file" name="uploadedFile" required />
+   
+
+
+<button type="submit">Next</button> 
+
+
+ </form> 
+ 
+
+@if (ViewBag.Message !=null )
+{
+    <p style="color: green">@ViewBag.Message</p>
+}
+
+
+ 
